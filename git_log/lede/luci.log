@@ -1,9 +1,10 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/f3e3ad228be8cc63a51eaede79cb895798015da1...aad9a4673d6110962474b73b36f95af9d4dfd1dd)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/aad9a4673d6110962474b73b36f95af9d4dfd1dd...a1ce24035041e24f84ccc9f66336f29b70f2e34c)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-aad9a4673d|github-actions[bot]|Fri Nov 27 10:52:04 2026 +0000|ci: sync upstream luci applications
+a1ce240350|coolsnowwolf|Sun Nov 29 03:12:47 2026 +0800|luci-proto-openvpnc: upload one profile per interface
+817accc892|github-actions[bot]|Sat Nov 28 10:28:04 2026 +0000|ci: sync upstream luci applications
 </details>
