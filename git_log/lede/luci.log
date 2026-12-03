@@ -1,12 +1,10 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/a1ce24035041e24f84ccc9f66336f29b70f2e34c...09f020bce48b73dd28fecd163f6123038738e116)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/09f020bce48b73dd28fecd163f6123038738e116...c288e6e0678f004b2314b5f3734ed53fa4bb5df2)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-09f020bce4|github-actions[bot]|Tue Dec 1 19:17:30 2026 +0000|ci: sync upstream luci applications
-0ad50b4efb|coolsnowwolf|Tue Dec 1 01:47:27 2026 +0800|luci: raise HTTP form content limit to 20 MiB
-7caf71c0fa|coolsnowwolf|Tue Dec 1 01:38:18 2026 +0800|luci-app-hqos: add per-client QoS application
-e2975c9510|github-actions[bot]|Mon Nov 30 11:36:03 2026 +0000|ci: sync upstream luci applications
+c288e6e067|github-actions[bot]|Thu Dec 3 00:29:30 2026 +0000|ci: sync upstream luci applications
+399759f0d8|coolsnowwolf|Wed Dec 2 23:54:46 2026 +0800|luci-app-hqos: detect QWRT accelerator packages during scans
 </details>

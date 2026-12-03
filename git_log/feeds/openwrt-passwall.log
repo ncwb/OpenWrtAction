@@ -1,14 +1,10 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/9f703eb086befab2c980372ee7d000445baf825c...7b42a315d8cf94790cc2f6cac0db530f2ad6e453)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/7b42a315d8cf94790cc2f6cac0db530f2ad6e453...74103b6b1f790a7afa64f8bf4bcd0a4030e4df0e)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-7b42a315|lwbwrt|Tue Dec 1 23:09:29 2026 +0800|luci: bump 26.12.1
-149c63cd|lwbwrt|Tue Dec 1 22:45:41 2026 +0800|luci: fix redundant TCP DNS proxy rules for sing-box and Xray
-99847261|lwbwrt|Tue Dec 1 22:15:00 2026 +0800|luci: Avoid Tailscale fwmark conflicts
-d89ae2ef|lwbwrt|Mon Nov 30 20:32:46 2026 +0800|luci: add masque xmux in xray
-447fc037|lwbwrt|Sun Nov 29 21:06:11 2026 +0800|luci: improve rule list save redirect
-e3c9174d|uwei|Sun Nov 29 18:33:33 2026 +0800|luci: fix SS-Rust IPv6 TProxy listener address (#4527)
+74103b6b|lwbwrt|Wed Dec 2 23:39:01 2026 +0800|luci: support custom GitHub proxy URLs
+bd52ae76|lwbwrt|Wed Dec 2 23:18:57 2026 +0800|luci: add GitHub proxy support to rule updates
 </details>
