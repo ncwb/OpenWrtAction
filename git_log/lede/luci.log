@@ -1,10 +1,13 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/09f020bce48b73dd28fecd163f6123038738e116...c288e6e0678f004b2314b5f3734ed53fa4bb5df2)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/c288e6e0678f004b2314b5f3734ed53fa4bb5df2...6ea17e72414f93c57513e5e3f7f797e7b7c00884)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-c288e6e067|github-actions[bot]|Thu Dec 3 00:29:30 2026 +0000|ci: sync upstream luci applications
-399759f0d8|coolsnowwolf|Wed Dec 2 23:54:46 2026 +0800|luci-app-hqos: detect QWRT accelerator packages during scans
+6ea17e7241|coolsnowwolf|Wed Dec 9 17:41:25 2026 +0800|luci-mod-status: show SFP icons and hide DSA conduits
+aa40a0548a|coolsnowwolf|Tue Dec 8 10:48:54 2026 +0800|luci-mod-system: enable the NTP server when redirecting requests
+959a9306fd|coolsnowwolf|Mon Dec 7 02:41:44 2026 +0800|luci-theme-design: render sidebar before background checks
+4b6d3d3bd7|coolsnowwolf|Sun Dec 6 22:06:47 2026 +0800|luci-mod-status: show unavailable station rates
+5c084a5406|coolsnowwolf|Sun Dec 6 01:45:21 2026 +0800|luci-app-firewall: expose BCM Fullcone NAT6 mode
 </details>
