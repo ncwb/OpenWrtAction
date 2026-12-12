@@ -1,14 +1,11 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/e24c1bf26b619dc1800375e038b76e57f08c58c7...29b594d46b98411ab1c754b980013e03c1e73619)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/29b594d46b98411ab1c754b980013e03c1e73619...ede634e1b84b325f7308c4e7fec97c2c1389831d)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-29b594d4|coolsnowwolf|Fri Dec 11 01:15:59 2026 +0800|rust: bound bootstrap build parallelism
-d8a8e3c3|coolsnowwolf|Thu Dec 10 21:08:11 2026 +0800|packages: fix GCC 16 builds on x86_64
-d7d3c175|coolsnowwolf|Thu Dec 10 19:44:06 2026 +0800|coremark: allow rebuilding the benchmark
-7c330ad5|coolsnowwolf|Thu Dec 10 19:42:28 2026 +0800|packages: fix versions for APK packaging
-91fa4c4b|coolsnowwolf|Thu Dec 10 13:28:05 2026 +0800|airoha-xpon: recover AN7581 XG-PON RX MBI overrun storms
-cdd2a5ca|github-actions[bot]|Wed Dec 9 15:05:50 2026 +0000|ci: sync upstream packages
+ede634e1|coolsnowwolf|Sat Dec 12 03:45:23 2026 +0800|packages: preserve Perl and wget dependencies with APK
+e5dee3e4|github-actions[bot]|Fri Dec 11 18:23:44 2026 +0000|ci: sync upstream packages
+4b544593|coolsnowwolf|Fri Dec 11 09:50:48 2026 +0800|rust: raise default bootstrap parallelism to 16
 </details>
