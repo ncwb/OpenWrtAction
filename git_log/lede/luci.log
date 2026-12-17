@@ -1,11 +1,25 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/bc0d6b867dd77779347dc4fc358ac33600031c0f...c5795b370b97e9be389a030ab6b1bda609d6a296)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/c5795b370b97e9be389a030ab6b1bda609d6a296...f9ed71ef44cb74cc1e702eb4865cb67abe03c5a7)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-c5795b370b|coolsnowwolf|Sat Dec 12 04:05:57 2026 +0800|luci-app-hqos: publish packages per target
-845f0f8f40|github-actions[bot]|Fri Dec 11 18:11:32 2026 +0000|ci: sync upstream luci applications
-5ffdc33cb3|coolsnowwolf|Fri Dec 11 10:52:10 2026 +0800|luci-mod-network: restore wireless interface role labels
+f9ed71ef44|coolsnowwolf|Wed Dec 16 23:42:10 2026 +0800|luci-app-strongswan-swanctl: include the XFRM protocol on AN7581
+6141464636|coolsnowwolf|Wed Dec 16 22:29:31 2026 +0800|luci-app-hqos: prefer Airoha NPU HQOS on supported AN7581 devices
+8e2d11895f|coolsnowwolf|Wed Dec 16 22:02:18 2026 +0800|luci-app-design-config: follow system appearance and default to ShadowsocksR
+2493878974|Florian Eckert|Tue Oct 27 13:26:38 2026 +0000|luci-base: add FileUploadList widget and form option
+b745077d20|github-actions[bot]|Wed Dec 16 13:29:13 2026 +0000|ci: sync upstream luci applications
+209d54d004|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|luci-app-qos: retire duplicate view in favor of qos-legacy
+2642608c57|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|luci-app-weechat: avoid recursive dependency on the virtual package
+4514429e8b|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|luci-app-strongswan-swanctl: sync upstream and select strongSwan automatically
+9e9e5bbb22|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|luci-app-tailscale-community: sync with OpenWrt master
+b30e376fd8|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-weechat: import from OpenWrt LuCI master
+93f4a514ec|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-ustreamer: import from OpenWrt LuCI master
+65403a5094|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-shunt: import from OpenWrt LuCI master
+c2212d1045|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-sfp-info: import from OpenWrt LuCI master
+2288590e2d|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-qosify: import from OpenWrt LuCI master
+2088816858|coolsnowwolf|Wed Dec 16 14:06:03 2026 +0800|luci-app-qos-legacy: import from OpenWrt LuCI master
+
+
 </details>

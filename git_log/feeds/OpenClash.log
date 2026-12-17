@@ -1,0 +1,16 @@
+<details> <summary> <b>OpenClash new commit log :rocket: </b> </summary>
+
+#### [:mega: Full Changelog. ](https://github.com/vernesong/OpenClash/compare/f6d014551f8b7cdbcbaff5373690ac452a3d5da5...e5c2deb8a371e923954204cdfc693eb346cf33ff)  
+:heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
+
+SHA|Author|Date|Message
+-|-|-|-
+e5c2deb8|ADS|Mon Dec 14 20:05:01 2026 +0800|fix: update Gemini region detection (#5441)
+26d9232f|vernesong|Mon Dec 14 14:42:08 2026 +0800|chore: refine
+14300c3b|vernesong|Mon Dec 14 03:42:26 2026 +0800|0.48.022
+90d4d4b4|vernesong|Mon Dec 14 00:51:12 2026 +0800|0.48.021
+b245f3dc|pickrui|Mon Dec 14 00:31:49 2026 +0800|feat: support oixCloud team plans and preserve router settings across upgrades (#5440)
+2bd293d3|vernesong|Sun Dec 13 22:47:20 2026 +0800|chore: refine
+a5624cb0|Pavee Zheng|Sun Dec 13 04:39:54 2026 +0800|fix: handle unset UCI options and default fallbacks in add_cron (#5438)
+e59bc14d|vernesong|Sat Dec 12 19:56:50 2026 +0800|fix: cm6 read the viewport margin from the editor again
+</details>

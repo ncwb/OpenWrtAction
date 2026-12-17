@@ -1,11 +1,25 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/29b594d46b98411ab1c754b980013e03c1e73619...ede634e1b84b325f7308c4e7fec97c2c1389831d)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/ede634e1b84b325f7308c4e7fec97c2c1389831d...a05dc0e069ff6b329109b0bd1298bc104cdf97a8)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-ede634e1|coolsnowwolf|Sat Dec 12 03:45:23 2026 +0800|packages: preserve Perl and wget dependencies with APK
-e5dee3e4|github-actions[bot]|Fri Dec 11 18:23:44 2026 +0000|ci: sync upstream packages
-4b544593|coolsnowwolf|Fri Dec 11 09:50:48 2026 +0800|rust: raise default bootstrap parallelism to 16
+a05dc0e0|coolsnowwolf|Wed Dec 16 23:43:35 2026 +0800|strongswan: support the swanctl UCI schema and explicit configuration migration
+5a8d18ba|coolsnowwolf|Wed Dec 16 23:41:26 2026 +0800|strongswan: select the AN7581 IPsec client and ESP dependencies
+20d498af|coolsnowwolf|Wed Dec 16 18:45:33 2026 +0800|mihomo, xray-core: sync LoongArch64 packaging fix from helloworld
+cba7036b|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|librespeed-common: import OpenWrt package for LuCI integration
+b583176d|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|weechat: import OpenWrt package for LuCI integration
+befbfc71|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|shunt: import OpenWrt package for LuCI integration
+4aec8aec|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|bird-babel-collector: import OpenWrt package for LuCI integration
+1db4216e|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|ustreamer: import OpenWrt package for LuCI integration
+2e747a05|coolsnowwolf|Wed Dec 16 14:12:03 2026 +0800|tailscale: update to 1.106.5 and default to nftables
+8c2a2b88|coolsnowwolf|Wed Dec 16 02:00:21 2026 +0800|openvpn: limit the BSP patch sets and release bumps to AN7581 Linux 5.4
+920031ff|coolsnowwolf|Wed Dec 16 01:55:26 2026 +0800|ovpn-dco: connect AN7581 AES-GCM peers to the PPE virtual port
+c8b1f69a|coolsnowwolf|Wed Dec 16 01:55:26 2026 +0800|openvpn: wake DCO for deferred key promotion
+e8415a24|coolsnowwolf|Tue Dec 15 12:01:24 2026 +0800|openvpn: report DCO support for built-in ovpn drivers
+1f8bb571|coolsnowwolf|Tue Dec 15 12:01:24 2026 +0800|openvpn: select the in-tree ovpn driver on newer kernels
+780a8fbf|coolsnowwolf|Mon Dec 14 21:58:01 2026 +0800|fttr: guard the Airoha PPE dependency and select rpcd for ZTE mesh
+
+
 </details>
