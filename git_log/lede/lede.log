@@ -1,24 +1,20 @@
 <details> <summary> <b>lede new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/2f098ef2a8d4c9822702900ce4fc9757039087b3...f4e5550cc12428874a86c98a0019fad46293b2f1)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/f4e5550cc12428874a86c98a0019fad46293b2f1...b42f68093931a7e8925225419ae2920f5fcd2ccd)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-f4e5550cc|coolsnowwolf|Sat Dec 19 14:37:34 2026 +0800|ci: fit Filogic recovery images in the 32 MiB SD card partition
-c8778176d|coolsnowwolf|Sat Dec 19 14:37:34 2026 +0800|mediatek: fix the MT7988A RFB SD card installation layout
-642ae7078|tianzhisun|Sat Dec 19 12:26:06 2026 +0800|qca-nss: fix sysctl registration, VLAN fallback and ECM reload handling (#14352)
-a9dabb04c|tianzhisun|Sat Dec 19 12:25:42 2026 +0800|fstools, automount: skip UBI-owned NAND probes and filter hotplug events early (#14353)
-4ba4e3eb4|tianzhisun|Sat Dec 19 12:25:13 2026 +0800|qualcommax: read AP8220 factory MACs and recognize its UBI rootfs container (#14354)
-02072f475|coolsnowwolf|Sat Dec 19 11:16:17 2026 +0800|ci: include LuCI package management in all firmware builds
-76a7d344a|coolsnowwolf|Fri Dec 18 16:09:24 2026 +0800|ci: preserve ZTE build logs and check ksmbd and G7715V5 images
-0ec66a108|coolsnowwolf|Fri Dec 18 16:09:24 2026 +0800|zte: disable the oversized dual-slot SR1010 profile
-597f6cb07|coolsnowwolf|Fri Dec 18 12:31:21 2026 +0800|kernel: fix SMB module dependencies on Linux 6.18 and 7.3
-bffa6d49b|coolsnowwolf|Fri Dec 18 10:44:34 2026 +0800|zte: sync ZWRT fixes, add F7015MV3 and include Mesh in CI images
-4ae6a4753|coolsnowwolf|Fri Dec 18 10:36:20 2026 +0800|ci: expand ZTE firmware defaults and include Chinese firewall translations
-8a5d8606d|coolsnowwolf|Thu Dec 17 14:17:59 2026 +0800|kernel: backport TLS plaintext copy cursor fix to 5.4, 5.10 and 5.15
-aa2f32c51|coolsnowwolf|Thu Dec 17 13:22:53 2026 +0800|zte: sync ZX279133 and ZX279132 fixes from ZWRT
-9759f93c4|coolsnowwolf|Thu Dec 17 13:02:01 2026 +0800|base-files: set the default release version to 25.12.6
-77f22445b|coolsnowwolf|Thu Dec 17 12:03:57 2026 +0800|ci: include default settings and autocore in all firmware builds
-
+b42f68093|coolsnowwolf|Sun Dec 20 04:37:07 2026 +0800|ci: reuse toolchains after firmware-only target changes
+a16cb130c|coolsnowwolf|Sun Dec 20 03:15:35 2026 +0800|zte: fix NAND sysupgrade tar validation on SG350H and related boards
+5c4612066|coolsnowwolf|Sun Dec 20 01:28:04 2026 +0800|ci: check ZTE upgrade images against each device's image list
+c080abcc6|coolsnowwolf|Sun Dec 20 00:10:30 2026 +0800|Merge pull request #14359 from milkman-wang
+e88b1b318|coolsnowwolf|Sun Dec 20 00:06:38 2026 +0800|kernel: bump 7.3 to 7.3.10 and refresh execmem patch
+3c42601f8|coolsnowwolf|Sun Dec 20 00:06:38 2026 +0800|kernel: bump LTS releases to 6.1.196, 6.6.166, 6.12.123 and 6.18.69
+3e3c1b14e|coolsnowwolf|Sun Dec 20 00:02:18 2026 +0800|zte: fix G7615 XG-PON bring-up and sync ZWRT updates
+ac2557e29|milkman-wang|Sun Dec 20 00:15:44 2026 +0900|qca-nss-drv: avoid the NSS firmware short TX fragment copy
+8e941fa73|milkman-wang|Sun Dec 20 00:15:44 2026 +0900|qca-nss-dp: no hardware GSO for IPv6 with extension headers
+3ff819fe2|coolsnowwolf|Sat Dec 19 22:05:55 2026 +0800|ci: reuse host tools and cross toolchains from firmware releases
+56a7f8905|高|Sat Dec 19 21:19:32 2026 +0800|zte-iptv: use fw4 chain-pre directory instead of chain-prepend (#14356)
+9a4619d1b|nicolasjoelonline|Sat Dec 19 21:19:12 2026 +0800|zte-pon-tools: fall back to /etc/zte-pon-calib when BOSA calibration MTD is empty (#14358)
 </details>

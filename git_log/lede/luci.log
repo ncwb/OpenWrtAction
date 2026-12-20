@@ -1,16 +1,14 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/f9ed71ef44cb74cc1e702eb4865cb67abe03c5a7...6ddfe650479fc1a02db93c88294091291a6e5e31)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/6ddfe650479fc1a02db93c88294091291a6e5e31...d3dd8c45d1ea41458541d464e6520d8b5e20c528)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-6ddfe65047|github-actions[bot]|Sat Dec 19 07:55:37 2026 +0000|ci: sync upstream luci applications
-f0fb7d9ad7|coolsnowwolf|Sat Dec 19 01:03:08 2026 +0800|luci-proto-openvpnc: keep domain-specific DNS servers out of global resolution
-649c6cea87|coolsnowwolf|Fri Dec 18 23:02:12 2026 +0800|luci-mod-network: fix IPv4 suggestions for static DHCP leases
-461f33c950|github-actions[bot]|Fri Dec 18 08:16:34 2026 +0000|ci: sync upstream luci applications
-d03d151b59|coolsnowwolf|Fri Dec 18 10:36:20 2026 +0800|luci-base: detect hardware flow offload across ZX279133 boards and translate zone policies
-6db553d8db|coolsnowwolf|Fri Dec 18 10:21:57 2026 +0800|luci-base: show NPU and Flow counts on ZX279133 boards
-fccd0b163a|Fall Fall|Fri Dec 18 10:18:17 2026 +0800|luci-base: prevent concurrent uhttpd workers from sharing a ubus socket
-1a4f02a2ea|github-actions[bot]|Thu Dec 17 08:27:46 2026 +0000|ci: sync upstream luci applications
+d3dd8c45d1|coolsnowwolf|Sun Dec 20 21:49:10 2026 +0800|luci-app-ddns: show username for script-based providers
+7990ed5262|coolsnowwolf|Sun Dec 20 21:43:59 2026 +0800|luci-app-hqos: support per-client NSS and PPE shaping on IPQ60xx
+c6d8068ff3|coolsnowwolf|Sun Dec 20 18:05:46 2026 +0800|luci-theme-design: move mode switch before refresh and redraw system icon
+e46a7c6885|github-actions[bot]|Sun Dec 20 08:11:22 2026 +0000|ci: sync upstream luci applications
+6479f98f4d|sKyissKy|Sat Dec 19 22:21:54 2026 +0800|luci-theme-design: integrate settings and color mode switching (#437)
+267afb0547|StarField Xu|Sat Dec 19 22:21:11 2026 +0800|luci-mod-network, luci-mod-status: resolve Wi-Fi client details via MLD address (#438)
 </details>

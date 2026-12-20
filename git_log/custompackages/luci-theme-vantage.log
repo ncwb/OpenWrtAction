@@ -1,25 +1,16 @@
 <details> <summary> <b>luci-theme-vantage new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/5d1c3fe18518de4db8fa5ddbfd7d7d217ff09067...1b333c85ae2dff04547da87ad5e1d61a3a8a9de1)  
+#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/1b333c85ae2dff04547da87ad5e1d61a3a8a9de1...94995f023d6551c921c34f977f588779fd4d7dde)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-1b333c8|anothaDev|Sat Dec 19 14:04:10 2026 +0200|Show PR impact and group weekly GitHub Actions updates (#324)
-396fd5f|anothaDev|Sat Dec 19 00:07:13 2026 +0200|Pin both SDK builds for Vantage 1.4.0 (#317)
-4500c4a|anothaDev|Fri Dec 18 23:54:59 2026 +0200|Prepare Vantage 1.4.0 for both supported OpenWrt releases (#316)
-da8ecf3|anothaDev|Fri Dec 18 23:41:44 2026 +0200|Refresh the Vantage 1.4 showcase and shorten the README (#314)
-8535220|anothaDev|Fri Dec 18 22:49:34 2026 +0200|Expand LuCI navigation and improve paired AP details, icons and WAN failover (#311)
-53098d3|anothaDev|Fri Dec 18 13:25:54 2026 +0200|Show IPv4 multipath weights on matching WAN cards (#292)
-4dca7bc|anothaDev|Thu Dec 17 12:26:15 2026 +0200|Pin both SDK builds for Vantage 1.3.9 (#303)
-2d191b4|anothaDev|Thu Dec 17 12:13:20 2026 +0200|Prepare Vantage 1.3.9 for both supported OpenWrt releases (#302)
-3e0140c|anothaDev|Thu Dec 17 12:03:52 2026 +0200|Handle file-installed packages in the Appearance upgrade command (#301)
-9bc28e1|anothaDev|Thu Dec 17 11:57:00 2026 +0200|Bind each Vantage upgrade to one locally checked package list (#300)
-63ab961|anothaDev|Thu Dec 17 11:49:35 2026 +0200|Cover client searches and UPnP descriptions in screenshot mode (#299)
-b3aafa0|anothaDev|Thu Dec 17 11:41:24 2026 +0200|Keep synthetic RPC counters consistent within each dashboard poll (#298)
-8fe281f|anothaDev|Thu Dec 17 09:54:23 2026 +0200|Keep the dashboard usable when canvas drawing is unavailable (#297)
-05e82bb|anothaDev|Thu Dec 17 08:40:50 2026 +0200|Add update actions in Appearance and an optional Vantage updater (#291)
-53ba817|anothaDev|Thu Dec 17 08:32:51 2026 +0200|Run the VLAN uplink drawer test independently (#296)
-
-
+94995f0|anothaDev|Sun Dec 20 12:24:03 2026 +0200|Pin the Vantage 1.4.1 package checksums (#329)
+9cb645c|anothaDev|Sun Dec 20 12:07:56 2026 +0200|Prepare Vantage 1.4.1 (#328)
+bebdb03|anothaDev|Sun Dec 20 11:51:32 2026 +0200|Add an interactive Vantage demo and installer to GitHub Pages (#327)
+7d83d8d|Eldhose|Sun Dec 20 12:33:15 2026 +0530|Customize: choose which provider tiles show (#315)
+f216235|anothaDev|Sat Dec 19 18:16:59 2026 +0200|Avoid lockout advice on a masquerading management LAN (#322)
+b7ce8aa|anothaDev|Sat Dec 19 18:08:06 2026 +0200|Guide contributors from a reproducible report to a focused PR (#323)
+d29cb4c|anothaDev|Sat Dec 19 17:58:40 2026 +0200|Resolve PR impact base from the merge commit first parent (#326)
+5b12143|dependabot[bot]|Sat Dec 19 17:47:33 2026 +0200|Bump the github-actions group with 5 updates (#325)
 </details>

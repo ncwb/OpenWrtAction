@@ -1,14 +1,9 @@
 <details> <summary> <b>OpenClash new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/vernesong/OpenClash/compare/e5c2deb8a371e923954204cdfc693eb346cf33ff...71dc6aec96e30bf46a71e6a1044d6e229f692ed6)  
+#### [:mega: Full Changelog. ](https://github.com/vernesong/OpenClash/compare/71dc6aec96e30bf46a71e6a1044d6e229f692ed6...c44feb081b9e260b52bb7f0d787e8fbe9b858307)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-71dc6aec|vernesong|Sat Dec 19 17:56:54 2026 +0800|chore: clients probe tool #5449
-01714447|vernesong|Sat Dec 19 17:03:10 2026 +0800|chore: refine
-1972ba09|vernesong|Sat Dec 19 05:44:48 2026 +0800|0.48.023
-b5286b40|vernesong|Sat Dec 19 05:44:24 2026 +0800|chore: add auto ua mode and concurrent Direct downloads
-4d433ed1|pickrui|Fri Dec 18 23:01:17 2026 +0800|Preserve router settings across updates and fix LuCI usage and diagnostics (#5445)
-cde220b4|vernesong|Fri Dec 18 03:38:29 2026 +0800|chore: refine codes
+c44feb08|vernesong|Sat Dec 19 21:58:41 2026 +0800|0.48.024
 </details>

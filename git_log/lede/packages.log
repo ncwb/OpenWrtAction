@@ -1,13 +1,9 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/a05dc0e069ff6b329109b0bd1298bc104cdf97a8...96f770111db45309b676bfb672a780ec95ef7091)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/96f770111db45309b676bfb672a780ec95ef7091...aee39188ccfcf997dba0fd46b66fda0186f139aa)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-96f77011|coolsnowwolf|Fri Dec 18 16:50:28 2026 +0800|ksmbd-tools: rebuild when the kernel module dependency changes
-8ebf4339|github-actions[bot]|Fri Dec 18 08:29:41 2026 +0000|ci: sync upstream packages
-18e366cb|coolsnowwolf|Fri Dec 18 15:55:47 2026 +0800|i2c-tools: only build selected SMBus bindings and handle rebuilds
-deaa5b40|coolsnowwolf|Fri Dec 18 14:26:22 2026 +0800|airoha-pon-frontends: enable AN7583 and parse HG5580A UX3363 calibration
-cf59974f|coolsnowwolf|Thu Dec 17 21:02:27 2026 +0800|uugamebooster: use H3C NX30Pro v14.14.4 on aarch64
+aee39188|coolsnowwolf|Sun Dec 20 00:43:37 2026 +0800|strongswan: scan for the Airoha ESP offload module before depending on it
 </details>
