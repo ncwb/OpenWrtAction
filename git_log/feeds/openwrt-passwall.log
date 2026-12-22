@@ -1,11 +1,12 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/ed6cd187659e0c08f040600cf0c72dfa8031f500...14260baa9c4bc035d7d625ff870a967ca5a2cc09)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/14260baa9c4bc035d7d625ff870a967ca5a2cc09...1a3ce4c003cbd1d1aa4234e98e22d79beb8cab09)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-14260baa|lwbwrt|Sat Dec 19 23:57:25 2026 +0800|luci: add shunt node tips to FAQ
-e8429cab|lwbwrt|Sat Dec 19 15:31:02 2026 +0800|luci: adjust DNS handling when using shunt nodes
-ed6cd187|lwbwrt|Sat Dec 19 15:31:02 2026 +0800|luci: adjust DNS handling when using shunt nodes
+1a3ce4c0|lwbwrt|Tue Dec 22 11:55:14 2026 +0800|luci: fix sing-box DNS resolution and detour for IPv6-only WireGuard nodes
+77225adb|lwbwrt|Tue Dec 22 09:49:22 2026 +0800|luci: respect XHTTP download DNS settings and inherit node-specific DNS when configured
+ed2cd8f4|lwbwrt|Mon Dec 21 19:53:34 2026 +0800|luci: respect theme layout for component update rows
+a84a571f|YourLi|Sun Dec 20 23:39:16 2026 +0800|luci: fix node selector responsive width collapse and multivalue height overflow
 </details>

@@ -1,9 +1,11 @@
 <details> <summary> <b>OpenClash new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/vernesong/OpenClash/compare/71dc6aec96e30bf46a71e6a1044d6e229f692ed6...c44feb081b9e260b52bb7f0d787e8fbe9b858307)  
+#### [:mega: Full Changelog. ](https://github.com/vernesong/OpenClash/compare/c44feb081b9e260b52bb7f0d787e8fbe9b858307...e3efce5989abe27bdcdeb1bf6869270b53837266)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-c44feb08|vernesong|Sat Dec 19 21:58:41 2026 +0800|0.48.024
+e3efce59|vernesong|Mon Dec 21 20:26:21 2026 +0800|0.48.025
+a05b74d1|vernesong|Mon Dec 21 04:10:56 2026 +0800|chore: clients probe use nud
+f3c37e0d|vernesong|Mon Dec 21 00:21:07 2026 +0800|fix typo
 </details>
