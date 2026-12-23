@@ -1,12 +1,11 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/d3dd8c45d1ea41458541d464e6520d8b5e20c528...c6f02dfbbd604358e71731137e33826a1e31139a)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/c6f02dfbbd604358e71731137e33826a1e31139a...033666db0ae8c829cb892235a82aec3ef4d01c58)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-c6f02dfbbd|coolsnowwolf|Tue Dec 22 04:01:28 2026 +0800|luci-app-openvpn-server: enable AES-GCM DCO on ZX279133
-132f8dd5bb|coolsnowwolf|Tue Dec 22 02:39:49 2026 +0800|luci-mod-status: label NPU and software flows separately on ZTE
-358b2c2ce6|github-actions[bot]|Mon Dec 21 08:55:57 2026 +0000|ci: sync upstream luci applications
-ccd0567bdc|coolsnowwolf|Mon Dec 21 13:13:24 2026 +0800|luci-mod-network: allow up to 65535 DNS cache entries
+033666db0a|coolsnowwolf|Wed Dec 23 00:16:21 2026 +0800|rpcd-mod-luci: include shared ZTE NPU traffic in client rates
+46f4a0f3ed|coolsnowwolf|Tue Dec 22 23:11:29 2026 +0800|luci-app-openclash: fall back to the packaged Mihomo core
+18864821cb|github-actions[bot]|Tue Dec 22 08:55:09 2026 +0000|ci: sync upstream luci applications
 </details>

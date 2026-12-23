@@ -1,12 +1,11 @@
 <details> <summary> <b>luci-theme-vantage new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/94995f023d6551c921c34f977f588779fd4d7dde...11453959917cfeff98972171352b6e59e8f43d18)  
+#### [:mega: Full Changelog. ](https://github.com/anothaDev/luci-theme-vantage/compare/11453959917cfeff98972171352b6e59e8f43d18...37e855c6c9430daed39769e52a0ce8aa0eb045cb)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-1145395|anothaDev|Mon Dec 21 12:24:02 2026 +0200|Reduce dashboard polling with Low-power router enabled (#331)
-0f4d0be|anothaDev|Mon Dec 21 12:15:17 2026 +0200|Clear stale dashboard traffic rates after counter resets (#330)
-df4d577|anothaDev|Mon Dec 21 10:08:45 2026 +0200|Align PassWall component update buttons with LuCI form fields (#336)
-1505b11|colornone|Mon Dec 21 15:54:47 2026 +0800|Check all apk sources before upgrading Vantage packages (#333)
+37e855c|anothaDev|Tue Dec 22 16:09:21 2026 +0200|Test Low-power dashboard polling and chart recovery (#342)
+bc64923|RChefo|Tue Dec 22 08:15:35 2026 +0200|Explain client icons and demo tiles in dashboard troubleshooting (#340)
+a0fadf6|Freddy Lin|Tue Dec 22 14:03:39 2026 +0800|Add Traditional Chinese translations for all six packages (#338)
 </details>

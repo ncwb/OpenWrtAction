@@ -1,16 +1,12 @@
 <details> <summary> <b>lede new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/b42f68093931a7e8925225419ae2920f5fcd2ccd...b3186c51406dffe00da1461699344146e07246c8)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/b3186c51406dffe00da1461699344146e07246c8...daf8010c3274ad52bd1e83b51cf9d16ed0860451)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-b3186c514|coolsnowwolf|Tue Dec 22 11:31:14 2026 +0800|zte: sync ZWRT board, PON, flowtable and ZMesh updates
-0c5396477|tianzhisun|Tue Dec 22 11:12:31 2026 +0800|qca-nss-ecm: fix Linux 6.18 TCP conntrack sync, fw4 defaults and configurable accel delay (#14373)
-b02d60317|coolsnowwolf|Tue Dec 22 11:11:34 2026 +0800|OpenWrt v25.12.7: adjust config defaults
-3d67ffbd4|coolsnowwolf|Tue Dec 22 11:10:21 2026 +0800|uhttpd: update to 2026-11-05 to fix security issues
-a5ab9ccd3|coolsnowwolf|Mon Dec 21 15:19:31 2026 +0800|ci: cache ZTE host tools and toolchain before firmware compilation
-6638be68d|coolsnowwolf|Mon Dec 21 15:19:31 2026 +0800|zte: enable the LuCI firmware slot manager and translations for SR7420
-860d93edf|binge8|Mon Dec 21 12:36:55 2026 +0800|kernel: fix kmod-lib-xor packaging for xor-neon-arm64.ko (#14370)
-ecbe30a4b|coolsnowwolf|Mon Dec 21 12:34:42 2026 +0800|zte: sync ZWRT board support, wireless offload and Mesh updates
+daf8010c3|coolsnowwolf|Tue Dec 22 17:12:56 2026 +0800|ci: scope toolchain cache keys to selected GCC and kernel header inputs
+0cbdb283b|coolsnowwolf|Tue Dec 22 16:19:45 2026 +0800|zte: sync NPU SQM, FTTR, PON and ZMesh updates from ZWRT
+1033b6a90|coolsnowwolf|Tue Dec 22 14:23:08 2026 +0800|target/toolchain: fix sysroot and library search paths after relocation
+5b6d625f6|coolsnowwolf|Tue Dec 22 14:23:08 2026 +0800|toolchain/gcc: add optional GCC 17 snapshot support
 </details>
