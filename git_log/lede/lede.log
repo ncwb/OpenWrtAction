@@ -1,12 +1,12 @@
 <details> <summary> <b>lede new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/b3186c51406dffe00da1461699344146e07246c8...daf8010c3274ad52bd1e83b51cf9d16ed0860451)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/lede/compare/daf8010c3274ad52bd1e83b51cf9d16ed0860451...bd19c6c57a42e104f1880ef613287c345b688db7)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-daf8010c3|coolsnowwolf|Tue Dec 22 17:12:56 2026 +0800|ci: scope toolchain cache keys to selected GCC and kernel header inputs
-0cbdb283b|coolsnowwolf|Tue Dec 22 16:19:45 2026 +0800|zte: sync NPU SQM, FTTR, PON and ZMesh updates from ZWRT
-1033b6a90|coolsnowwolf|Tue Dec 22 14:23:08 2026 +0800|target/toolchain: fix sysroot and library search paths after relocation
-5b6d625f6|coolsnowwolf|Tue Dec 22 14:23:08 2026 +0800|toolchain/gcc: add optional GCC 17 snapshot support
+bd19c6c57|huah6571|Thu Dec 24 23:44:22 2026 +0800|zmesh: fix owrt_ubus QWRT qcawificfg80211 adoption, band detection, FT gating and persistence (#14375)
+fe9991544|coolsnowwolf|Thu Dec 24 23:05:14 2026 +0800|kernel: bump 6.18 to 6.18.71 and 7.3 to 7.3.11
+a31e3bfeb|coolsnowwolf|Thu Dec 24 22:32:44 2026 +0800|zte: sync ZWRT board, wireless offload and ZMesh backhaul updates
+c6e446b17|coolsnowwolf|Wed Dec 23 18:46:14 2026 +0800|zte: sync ZX279133 and ZX279132 support with ZWRT
 </details>

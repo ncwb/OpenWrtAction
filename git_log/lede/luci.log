@@ -1,11 +1,11 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/c6f02dfbbd604358e71731137e33826a1e31139a...033666db0ae8c829cb892235a82aec3ef4d01c58)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/033666db0ae8c829cb892235a82aec3ef4d01c58...f99e336dc457ff3c301bdfb972f7c8d73cfe18dd)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-033666db0a|coolsnowwolf|Wed Dec 23 00:16:21 2026 +0800|rpcd-mod-luci: include shared ZTE NPU traffic in client rates
-46f4a0f3ed|coolsnowwolf|Tue Dec 22 23:11:29 2026 +0800|luci-app-openclash: fall back to the packaged Mihomo core
-18864821cb|github-actions[bot]|Tue Dec 22 08:55:09 2026 +0000|ci: sync upstream luci applications
+f99e336dc4|github-actions[bot]|Thu Dec 24 08:52:35 2026 +0000|ci: sync upstream luci applications
+68edf43160|coolsnowwolf|Thu Dec 24 12:57:17 2026 +0800|luci-app-strongswan-swanctl: expose AN7581 SOE packet offload
+0effec22c3|coolsnowwolf|Wed Dec 23 22:56:21 2026 +0800|luci-proto-ppp: match the five-second PPPoE LCP echo default
 </details>
