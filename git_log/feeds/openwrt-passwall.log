@@ -1,16 +1,25 @@
 <details> <summary> <b>openwrt-passwall new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/1a3ce4c003cbd1d1aa4234e98e22d79beb8cab09...c6f8a8a3133b1cea3cee21dc50fe01595614cbb4)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/c6f8a8a3133b1cea3cee21dc50fe01595614cbb4...8e4de4c7d53b97a9e4efa7fce51deb22ad45a26a)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-c6f8a8a3|lwbwrt|Fri Dec 25 00:23:22 2026 +0800|luci: query installed APK version offline and load app version asynchronously
-107cfc6f|lwbwrt|Thu Dec 24 23:03:31 2026 +0800|luci: make node IP bypass optional
-67d03eb0|lwbwrt|Thu Dec 24 20:37:19 2026 +0800|luci: run proxy processes with dedicated GID to prevent routing loops
-e149cd13|lwbwrt|Thu Dec 24 17:34:09 2026 +0800|luci: unify direct command execution and bypass proxy for node ping tests
-afa01c9b|lwbwrt|Thu Dec 24 10:17:08 2026 +0800|luci: allow stopping disabled services during subscription and rule updates
-745dd761|lwbwrt|Thu Dec 24 09:35:13 2026 +0800|luci: retain the latest 500 log lines instead of clearing the entire log
-becd8196|lwbwrt|Wed Dec 23 17:48:29 2026 +0800|luci: migrate Xray to Freedom firewall and remove legacy Mux support
-d8bd51d4|lwbwrt|Wed Dec 23 15:01:29 2026 +0800|luci: add branding guidelines and version source checks to bug reports
+8e4de4c7|lwbwrt|Wed Dec 30 09:42:52 2026 +0800|luci: delete protocol when switching to cores without one
+0a520028|lwbwrt|Wed Dec 30 01:45:51 2026 +0800|luci: Avoid temporary UCI writes when switching nodes and cores
+87edf50a|lwbwrt|Tue Dec 29 20:39:25 2026 +0800|luci: optimize node selector rendering and caching
+1d248b92|lwbwrt|Tue Dec 29 09:34:24 2026 +0800|luci: handle nftables rule snapshot and restore failures
+0d1bde4d|lwbwrt|Tue Dec 29 09:24:31 2026 +0800|luci: restore iptables rules atomically per table on firewall reload
+6bef71fb|lwbwrt|Mon Dec 28 22:43:30 2026 +0800|luci: fix iptables rule loss on firewall reload
+f9b0b76a|lwbwrt|Mon Dec 28 22:30:20 2026 +0800|luci: use direct connections to fetch certificate fingerprints
+b5da79c2|lwbwrt|Mon Dec 28 22:14:28 2026 +0800|luci: optimize log display
+d853f6cf|lwbwrt|Mon Dec 28 17:55:38 2026 +0800|luci: fix ACL proxy mode being overridden when using the global node
+3c14821e|lwbwrt|Mon Dec 28 17:02:59 2026 +0800|luci: add Traditional Chinese translations
+c0825ddf|lwbwrt|Mon Dec 28 11:34:12 2026 +0800|luci: add i18n support for logs and standardize log indentation
+7a5a2879|lwbwrt|Mon Dec 28 00:16:21 2026 +0800|luci: improve subscription node matching for nodes sharing the same address and port
+b1c329fd|Flynn|Sun Dec 27 20:10:23 2026 +0800|luci: use flat settings for the SOCKS outbound in gen_proto_config (Xray 26.12.22+) (#4548)
+55edbc83|lwbwrt|Sun Dec 27 20:01:46 2026 +0800|luci: optimize Luci update logic
+9e20a2ea|lwbwrt|Sun Dec 27 11:31:29 2026 +0800|luci: serialize server lifecycle operations with flock
+
+
 </details>

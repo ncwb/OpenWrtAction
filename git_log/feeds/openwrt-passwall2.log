@@ -1,13 +1,24 @@
 <details> <summary> <b>openwrt-passwall2 new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/432261c7dff230d48fcfea1ef403683278276b38...8181a27361fef65f28d59d6e1d31e02f24bbf9a3)  
+#### [:mega: Full Changelog. ](https://github.com/Openwrt-Passwall/openwrt-passwall2/compare/8181a27361fef65f28d59d6e1d31e02f24bbf9a3...ca364e322c52f99135da03d5a255566d807aac3d)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-8181a27|lwbwrt|Fri Dec 25 00:24:17 2026 +0800|luci: query installed APK version offline and load app version asynchronously
-5485629|lwbwrt|Thu Dec 24 10:18:20 2026 +0800|luci: allow stopping disabled services during subscription and rule updates
-a2885c3|lwbwrt|Thu Dec 24 09:38:09 2026 +0800|luci: retain the latest 500 log lines instead of clearing the entire log
-0cfefe0|lwbwrt|Wed Dec 23 17:52:03 2026 +0800|luci: migrate Xray to Freedom firewall and remove legacy Mux support
-3b542dc|lwbwrt|Wed Dec 23 15:10:03 2026 +0800|luci: add branding guidelines and version source checks to bug reports
+ca364e3|lwbwrt|Wed Dec 30 09:44:52 2026 +0800|luci: delete protocol when switching to cores without one
+e5da063|lwbwrt|Wed Dec 30 01:54:44 2026 +0800|luci: Avoid temporary UCI writes when switching nodes and cores
+3f27a29|lwbwrt|Tue Dec 29 20:43:53 2026 +0800|luci: optimize node selector rendering and caching
+b24099c|Graveyard9988|Tue Dec 29 05:22:44 2026 +0330|luci: bind CN shunt rules to their intended outbounds (#1398)
+7d543f5|lwbwrt|Mon Dec 28 22:30:42 2026 +0800|luci: use direct connections to fetch certificate fingerprints
+3440dca|lwbwrt|Mon Dec 28 22:16:16 2026 +0800|luci: optimize log display
+65ccd12|Graveyard9988|Mon Dec 28 15:04:17 2026 +0330|luci: restore external geosite domains in Xray shunt rules (#1395)
+2be9b99|lwbwrt|Mon Dec 28 00:16:49 2026 +0800|luci: improve subscription node matching for nodes sharing the same address and port
+c3e9343|Graveyard9988|Sun Dec 27 11:28:07 2026 +0330|luci: support complete Xray JSON subscriptions (#1372)
+48d37fe|Graveyard9988|Sun Dec 27 11:25:24 2026 +0330|ci: pin GitHub Actions to full commit SHAs (#1384)
+79b4435|AmirGHaghighi|Sun Dec 27 11:24:27 2026 +0330|Update README.md (#1377)
+f0c9c01|lwbwrt|Sun Dec 27 11:32:08 2026 +0800|luci: serialize server lifecycle operations with flock
+1d67fa6|lwbwrt|Sun Dec 27 11:05:23 2026 +0800|luci: fix server startup and prevent duplicate server processes
+0b70ea5|lwbwrt|Sat Dec 26 22:05:55 2026 +0800|luci: improve mobile status card layout and prevent theme style conflicts
+4764c7d|lwbwrt|Fri Dec 25 16:09:19 2026 +0800|luci: fix node URL tests when the service is stopped
+
 </details>

@@ -1,11 +1,16 @@
 <details> <summary> <b>luci new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/033666db0ae8c829cb892235a82aec3ef4d01c58...f99e336dc457ff3c301bdfb972f7c8d73cfe18dd)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/luci/compare/f99e336dc457ff3c301bdfb972f7c8d73cfe18dd...bc82b1029e48bfcf9891087b42b98eabadd0a2d1)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-f99e336dc4|github-actions[bot]|Thu Dec 24 08:52:35 2026 +0000|ci: sync upstream luci applications
-68edf43160|coolsnowwolf|Thu Dec 24 12:57:17 2026 +0800|luci-app-strongswan-swanctl: expose AN7581 SOE packet offload
-0effec22c3|coolsnowwolf|Wed Dec 23 22:56:21 2026 +0800|luci-proto-ppp: match the five-second PPPoE LCP echo default
+bc82b1029e|coolsnowwolf|Tue Dec 29 18:55:56 2026 +0800|luci-app-hqos, luci-app-strongswan-swanctl: support AN7583 BSP 5.4
+0f6a436e9d|github-actions[bot]|Tue Dec 29 09:37:19 2026 +0000|ci: sync upstream luci applications
+8f7ead000a|github-actions[bot]|Mon Dec 28 09:50:21 2026 +0000|ci: sync upstream luci applications
+74190e5ca8|coolsnowwolf|Mon Dec 28 17:18:38 2026 +0800|luci-app-msd_lite: switch to the QWRT Lua implementation
+94affe49d2|github-actions[bot]|Sun Dec 27 08:50:17 2026 +0000|ci: sync upstream luci applications
+cc68f16785|coolsnowwolf|Sun Dec 27 13:12:13 2026 +0800|luci: reduce repeated module probes and cache Design translations and firewall menu targets
+25d65bb816|github-actions[bot]|Sat Dec 26 08:40:03 2026 +0000|ci: sync upstream luci applications
+35fc994f0e|github-actions[bot]|Fri Dec 25 09:01:20 2026 +0000|ci: sync upstream luci applications
 </details>
